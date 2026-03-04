@@ -1,0 +1,92 @@
+----- New Question -----
+ConsoleApp6.AnswerList
+
+----- New Question -----
+ConsoleApp6.AnswerList
+
+----- New Question -----
+ConsoleApp6.AnswerList
+
+----- New Question -----
+System.Collections.Generic.List`1[ConsoleApp6.Answer]
+
+----- New Question -----
+System.Collections.Generic.List`1[ConsoleApp6.Answer]
+
+----- New Question -----
+System.Collections.Generic.List`1[ConsoleApp6.Answer]
+
+----- New Question -----
+System.Collections.Generic.List`1[ConsoleApp6.Answer]
+
+----- New Question -----
+System.Collections.Generic.List`1[ConsoleApp6.Answer]
+
+----- New Question -----
+System.Collections.Generic.List`1[ConsoleApp6.Answer]
+
+----- New Question -----
+1/Hankok
+
+
+----- New Question -----
+1/True
+
+
+----- New Question -----
+1/Cairo
+2/Giza
+3/Qena
+
+
+----- New Answer -----
+
+
+----- New Answer -----
+
+
+----- New Answer -----
+
+
+----- New Answer -----
+3/Egypt
+
+
+----- New Answer -----
+2/False
+
+
+----- New Answer -----
+1/Cairo
+2/Giza
+3/Qena
+
+
+----- New Answer -----
+3/Egypt
+
+
+----- New Answer -----
+2/False
+
+
+----- New Answer -----
+1/Cairo
+2/Giza
+3/Qena
+
+
+----- New Answer -----
+3/Egypt
+
+
+----- New Answer -----
+2/False
+
+
+----- New Answer -----
+1/Cairo
+2/Giza
+3/Qena
+
+
